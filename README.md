@@ -26,12 +26,13 @@
 
 #### 🛠 Projects
 
+- <img src="./assets/updraft.png" height="13"> **[Updraft](https://github.com/Bellonnna/updraft)**: an open-source OpenAI Skydive for macOS. Talk to it, it sees your screen and works in the background
 - <img src="./assets/mnemoflow.svg" height="13"> **[Mnemoflow](https://mnemoflow.com)**: AI mnemonics for English vocabulary, live at [mnemoflow.com](https://mnemoflow.com)
 - **Dada**: AI outfit community iOS app, WIP
-- **[WorkBuddy QQ2008](https://github.com/justtobeliev1/workbuddy-qq2008-theme)**: a nostalgic skin for WorkBuddy, its launch post hit **#1 on Tencent KM's trending list**
-- **[Bloom Learning](https://github.com/justtobeliev1/bloom-learning-repo)**: an agent skill that tutors you like a private teacher
-- **[Quiet CIO](https://github.com/justtobeliev1/quiet-cio-skill)**: investment discipline assistant, numbers by code, words by AI
-- **[Decision Lattice](https://github.com/justtobeliev1/decision-lattice)**: routes hard decisions through the right mental models
+- **[WorkBuddy QQ2008](https://github.com/Bellonnna/workbuddy-qq2008-theme)**: a nostalgic skin for WorkBuddy, its launch post hit **#1 on Tencent KM's trending list**
+- **[Bloom Learning](https://github.com/Bellonnna/bloom-learning-repo)**: an agent skill that tutors you like a private teacher
+- **[Quiet CIO](https://github.com/Bellonnna/quiet-cio-skill)**: investment discipline assistant, numbers by code, words by AI
+- **[Decision Lattice](https://github.com/Bellonnna/decision-lattice)**: routes hard decisions through the right mental models
 
 </td>
 </tr>
